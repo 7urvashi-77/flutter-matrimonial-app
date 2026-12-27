@@ -1,17 +1,28 @@
-# flutter_demo
+# Flutter Matrimonial App
 
-A new Flutter project.
+## About the Project
+A Matrimonial application developed using Flutter and Dart. It allows users to add, view, update, delete, and manage favourite user profiles.
 
-## Getting Started
+## Features
+- Add User
+- View User List
+- Edit User Details
+- Delete User
+- Add or Remove Favourite Users
+- Bottom Navigation
+- SQLite Database Integration
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter
+- Dart
+- SQLite
+- Android Studio
 
-A few resources to get you started if this is your first Flutter project:
+## Installation
+1. Clone this repository.
+2. Open the project in Android Studio or VS Code.
+3. Run `flutter pub get`.
+4. Run `flutter run`.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Developer
+BCA Student Project
